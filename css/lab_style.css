@@ -1,0 +1,29 @@
+main {
+  padding: 16px;
+}
+
+/* Step 1: CSS selectors and competing declarations */
+.important {
+  color: #b00020;
+  font-size: 20px;
+  padding: 12px;
+}
+
+/* TODO(human): add a second rule that gives the same paragraph a different color */
+
+/* Step 2: CSS Box Model */
+.box {
+  width: 250px;
+  padding: 20px;
+  border: 5px solid #3471B8;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.card-a {
+  box-sizing: content-box;
+}
+
+.card-b {
+  box-sizing: border-box;
+}
